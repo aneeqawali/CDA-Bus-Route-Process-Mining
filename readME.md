@@ -169,8 +169,8 @@ Process Mining
 
 ## Dashboard
 
-![Dashboard](images/dashboard_overview.png)
+![Dashboard](dashboard_overview.png)
 
 ## AI Trip Planner
 
-![Chatbot](images/chatbot.png)
+![Chatbot](chatbot.png)
